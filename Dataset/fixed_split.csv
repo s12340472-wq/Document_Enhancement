@@ -1,0 +1,31 @@
+source_id,split,category,original_filename,relative_path,source,note
+DOC_01,Development,Clean,AW_AR2011_0009_300DPI.webp,Development/Clean/AW_AR2011_0009_300DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_02,Development,Clean,AW_AR2011_0023_300DPI.webp,Development/Clean/AW_AR2011_0023_300DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_03,Development,Clean,AW_AR2011_0029_300DPI.webp,Development/Clean/AW_AR2011_0029_300DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_04,Development,Clean,Bombardier-AR2011_en_0029_250DPI.webp,Development/Clean/Bombardier-AR2011_en_0029_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_05,Development,Clean,CGI-AnnualReport2011complete_0036_250DPI.webp,Development/Clean/CGI-AnnualReport2011complete_0036_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_06,Development,Clean,CN-2011CN-AR-en_0016_250DPI.webp,Development/Clean/CN-2011CN-AR-en_0016_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_07,Development,Clean,CN-2011CN-AR-en_0017_250DPI.webp,Development/Clean/CN-2011CN-AR-en_0017_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_08,Development,Clean,CN-2011CN-AR-en_0019_250DPI.webp,Development/Clean/CN-2011CN-AR-en_0019_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_09,Development,Clean,CN-information-circular-2012-en_0028_250DPI.webp,Development/Clean/CN-information-circular-2012-en_0028_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_10,Development,Clean,CN-information-circular-2012-en_0055_250DPI.webp,Development/Clean/CN-information-circular-2012-en_0055_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_11,Development,Clean,Chevron-2010AnnualReport_0007_250DPI.webp,Development/Clean/Chevron-2010AnnualReport_0007_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_12,Development,Clean,CollegeOfDuPage-2011_2012_Budget_Sec04_0013_250DPI.webp,Development/Clean/CollegeOfDuPage-2011_2012_Budget_Sec04_0013_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_13,Final_Testing,Clean,Honda-ar2008_0007_250DPI.webp,Final_Testing/Clean/Honda-ar2008_0007_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_14,Final_Testing,Clean,Honda-ar2008_0008_250DPI.webp,Final_Testing/Clean/Honda-ar2008_0008_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_15,Development,Clean,Medtronic-mdt2011ar_0056_250DPI.webp,Development/Clean/Medtronic-mdt2011ar_0056_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_16,Development,Clean,NSERC-CRD_Evaluation_Report_e_0055_250DPI.webp,Development/Clean/NSERC-CRD_Evaluation_Report_e_0055_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_17,Development,Clean,NSERC-ten_year_evaluation_e_0134_250DPI.webp,Development/Clean/NSERC-ten_year_evaluation_e_0134_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_18,Final_Testing,Clean,QueensU-Budget_Report_2011-12_0011_250DPI.webp,Final_Testing/Clean/QueensU-Budget_Report_2011-12_0011_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_19,Final_Testing,Clean,RBC-ar_2011_e_0021_250DPI.webp,Final_Testing/Clean/RBC-ar_2011_e_0021_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_20,Final_Testing,Clean,SAP-2011-Annual-Report_0068_250DPI.webp,Final_Testing/Clean/SAP-2011-Annual-Report_0068_250DPI.webp,https://web.uvic.ca/~mcote/BDID/download.html,
+DOC_21,Final_Testing,Real_Degraded/Blur,WhatsApp Image 2026-12-15 at 12.51.06 PM(1).webp,Final_Testing/Real_Degraded/Blur/WhatsApp Image 2026-12-15 at 12.51.06 PM(1).webp,User-provided mobile image,
+DOC_22,Development,Real_Degraded/Blur,WhatsApp Image 2026-12-15 at 12.51.06 PM.webp,Development/Real_Degraded/Blur/WhatsApp Image 2026-12-15 at 12.51.06 PM.webp,User-provided mobile image,
+DOC_23,Final_Testing,Real_Degraded/Low_Light,Screenshot 2026-12-15 134301.webp,Final_Testing/Real_Degraded/Low_Light/Screenshot 2026-12-15 134301.webp,https://www.mdpi.com/sensors/sensors-20-02914/article_deploy/html/images/sensors-20-02914-g001.png,"Source as reported in conversation; screenshot, not original"
+DOC_24,Development,Real_Degraded/Low_Light,WhatsApp Image 2026-12-15 at 1.02.39 PM.webp,Development/Real_Degraded/Low_Light/WhatsApp Image 2026-12-15 at 1.02.39 PM.webp,User-provided mobile image,
+DOC_25,Development,Real_Degraded/Noise,WhatsApp Image 2026-12-15 at 1.20.15 PM.jpeg,Development/Real_Degraded/Noise/WhatsApp Image 2026-12-15 at 1.20.15 PM.jpeg,User-provided mobile image,Visible grain/blur; exact noise origin unverified
+DOC_26,Final_Testing,Real_Degraded/Noise,WhatsApp Image 2026-12-15 at 1.29.23 PM.webp,Final_Testing/Real_Degraded/Noise/WhatsApp Image 2026-12-15 at 1.29.23 PM.webp,User-provided mobile image,Visible grain/blur; exact noise origin unverified
+DOC_27,Final_Testing,Real_Degraded/Shadows,Screenshot 2026-12-15 134445.webp,Final_Testing/Real_Degraded/Shadows/Screenshot 2026-12-15 134445.webp,https://www.fairscan.org/blog/what-s-a-good-scan/shadows.webp,"Source as reported in conversation; screenshot, not original"
+DOC_28,Development,Real_Degraded/Shadows,WhatsApp Image 2026-12-15 at 1.15.1 PM.webp,Development/Real_Degraded/Shadows/WhatsApp Image 2026-12-15 at 1.15.1 PM.webp,User-provided mobile image,
+DOC_29,Development,Real_Degraded/Shadows,WhatsApp Image 2026-12-15 at 1.17.2 PM.webp,Development/Real_Degraded/Shadows/WhatsApp Image 2026-12-15 at 1.17.2 PM.webp,User-provided mobile image,
+DOC_30,Final_Testing,Real_Degraded/Shadows,WhatsApp Image 2026-12-15 at 1.38.06 PM.webp,Final_Testing/Real_Degraded/Shadows/WhatsApp Image 2026-12-15 at 1.38.06 PM.webp,User-provided mobile image,

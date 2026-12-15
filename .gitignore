@@ -1,0 +1,7 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+Dataset/Development/Synthetic/
+Dataset/Final_Testing/Synthetic/
+Results/
