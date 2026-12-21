@@ -1,0 +1,79 @@
+
+Image: Clean_Gray
+Minimum intensity: 13
+Maximum intensity: 255
+Intensity range: 242
+Pixel coordinates: (508, 1085)
+Center pixel: 35
+Neighborhood:
+[[105  35 217]
+ [105  35 217]
+ [102  33 214]]
+4-neighbors: [35, 33, 105, 217]
+8-neighbors: [35, 33, 105, 217, 105, 217, 102, 214]
+4-adjacent values: [35, 33, 105]
+8-adjacent values: [35, 33, 105, 105, 102]
+
+
+Image: Gaussian_Noise
+Minimum intensity: 0
+Maximum intensity: 255
+Intensity range: 255
+Pixel coordinates: (1265, 1190)
+Center pixel: 112
+Neighborhood:
+[[151 134 138]
+ [173 112 150]
+ [170 143 140]]
+4-neighbors: [134, 143, 173, 150]
+8-neighbors: [134, 143, 173, 150, 151, 138, 170, 140]
+4-adjacent values: []
+8-adjacent values: []
+
+
+Image: Salt_Pepper
+Minimum intensity: 0
+Maximum intensity: 255
+Intensity range: 255
+Pixel coordinates: (1298, 1060)
+Center pixel: 0
+Neighborhood:
+[[133 135 226]
+ [133   0 226]
+ [133 135 226]]
+4-neighbors: [135, 135, 133, 226]
+8-neighbors: [135, 135, 133, 226, 133, 226, 133, 226]
+4-adjacent values: []
+8-adjacent values: []
+
+
+Image: Uneven_Illumination
+Minimum intensity: 6
+Maximum intensity: 255
+Intensity range: 249
+Pixel coordinates: (420, 1236)
+Center pixel: 103
+Neighborhood:
+[[ 17  92 132]
+ [ 42 103 133]
+ [133 133 133]]
+4-neighbors: [92, 133, 42, 133]
+8-neighbors: [92, 133, 42, 133, 17, 132, 133, 133]
+4-adjacent values: [92, 42]
+8-adjacent values: [92, 42, 17]
+
+
+Image: Blur
+Minimum intensity: 20
+Maximum intensity: 255
+Intensity range: 235
+Pixel coordinates: (301, 591)
+Center pixel: 127
+Neighborhood:
+[[125 133 139]
+ [118 127 135]
+ [111 119 130]]
+4-neighbors: [133, 119, 118, 135]
+8-neighbors: [133, 119, 118, 135, 125, 139, 111, 130]
+4-adjacent values: [119, 118]
+8-adjacent values: [119, 118, 125, 111]

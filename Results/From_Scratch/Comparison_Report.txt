@@ -1,0 +1,12 @@
+
+Histogram Equalization
+Mean Absolute Difference: 0.000000
+Maximum Difference: 0
+NumPy Runtime: 0.033899 seconds
+OpenCV Runtime: 0.011577 seconds
+
+Mean Filter
+Mean Absolute Difference: 0.000000
+Maximum Difference: 0
+NumPy Runtime: 0.085108 seconds
+OpenCV Runtime: 0.007648 seconds

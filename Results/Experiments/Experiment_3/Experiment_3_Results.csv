@@ -1,0 +1,6 @@
+Filter,PSNR,SSIM,Runtime_ms
+Mean_5x5,21.0399,0.8429,4.5622
+Median_5x5,20.7631,0.8532,3.9105
+Gaussian_5x5,23.7573,0.8765,3.2589
+Ideal_Low_Pass_100,19.5171,0.7417,0.0043
+Gaussian_Low_Pass_100,19.954,0.8071,0.0024

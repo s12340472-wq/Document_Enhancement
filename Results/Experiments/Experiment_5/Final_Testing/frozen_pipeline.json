@@ -1,0 +1,20 @@
+{
+  "order_name": "Gamma_Contrast_Denoise",
+  "order": [
+    "gamma",
+    "contrast",
+    "denoise"
+  ],
+  "gamma": 0.4,
+  "gaussian_kernel": 5,
+  "median_kernel": 3,
+  "development_mean_ssim": 0.9016873064417913,
+  "development_mean_psnr": 19.297040670638594,
+  "real_routes": {
+    "noise": "Gaussian_Noise",
+    "blur": "none",
+    "low_light": "none",
+    "shadows": "none"
+  },
+  "test_random_seed": 43
+}

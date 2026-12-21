@@ -1,0 +1,6 @@
+Source_ID,Category,Comparison_File,Readability,Background_Uniformity,Noise_Removal,Edge_Preservation,Artifacts_or_Failure_Notes
+DOC_21,Real_Degraded/Blur,Real\DOC_21\Comparison.png,,,,,
+DOC_23,Real_Degraded/Low_Light,Real\DOC_23\Comparison.png,,,,,
+DOC_26,Real_Degraded/Noise,Real\DOC_26\Comparison.png,,,,,
+DOC_27,Real_Degraded/Shadows,Real\DOC_27\Comparison.png,,,,,
+DOC_30,Real_Degraded/Shadows,Real\DOC_30\Comparison.png,,,,,
